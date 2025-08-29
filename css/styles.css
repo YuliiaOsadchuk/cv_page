@@ -1,0 +1,167 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 1px;
+  line-height: 180%;
+  color: #5e6064;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  padding-left: 24px;
+}
+
+li {
+  margin-left: 12px;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  @media (min-width:1280px) {
+    padding: 64px;
+  }
+}
+
+.candidate {
+  display: grid;
+  width: 100%;
+  background-color: #fafafa;
+
+  @media (min-width:768px) {
+    grid-template-columns: 60% 40%;
+  }
+}
+
+.candidate__general {
+  padding: 16px;
+
+  @media (min-width:768px) {
+    border-right: 2px solid #ebebeb;
+    padding: 32px 32px 16px 32px;
+  }
+}
+
+.candidate__name {
+  font-size: 32px;
+  text-transform: uppercase;
+  padding-bottom: 16px;
+  font-weight: 600;
+  text-align: center;
+
+  @media (min-width:768px) {
+    text-align: left;
+  }
+}
+
+.candidate__position {
+  font-size: 16px;
+  text-transform: uppercase;
+  font-weight: 400;
+  text-align: center;
+
+  @media (min-width:768px) {
+    text-align: left;
+  }
+}
+
+.candidate__contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px;
+  background-color: #fafafa;
+  font-style: normal;
+
+  @media (min-width:768px) {
+    padding: 32px 32px 16px 32px;
+  }
+}
+
+.candidate__contact {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.details {
+  display: grid;
+
+  @media (min-width:768px) {
+    grid-template-columns: 60% 40%;
+  }
+}
+
+.main {
+  border-right: 2px solid #ebebeb;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+.section__title {
+  font-size: 22px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 5px;
+  padding: 12px 0 12px 32px;
+  border-top: 2px solid #ebebeb;
+  border-bottom: 2px solid #ebebeb;
+}
+
+.section__description {
+  font-size: 16px;
+  padding: 24px 32px;
+}
+
+.section__work {
+  padding: 24px 24px 0 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.section__work::before {
+  content: "";
+  width: 1px;
+  height: 100%;
+  position: absolute;
+  top: 36px;
+  left: 36px;
+  background-color: #000;
+}
+
+.section__company {
+  font-weight: bold;
+  font-size: 14px;
+  position: relative;
+}
+
+.section__company::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -26px;
+  background-color: #000;
+}
+
+.section__position {
+  font-weight: bold;
+}
+
+.education {
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
